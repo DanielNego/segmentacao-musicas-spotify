@@ -68,37 +68,37 @@ Os nomes são uma interpretação nossa, feita a partir do mapa de calor do perf
 ## Gráficos
 
 ### Distribuição das características
-![Histogramas das características](graficos/1_histogramas_caracteristicas.png)
+![Histogramas das características](gráficos/1_histogramas_caracteristicas.png)
 
 A maioria das músicas tem pouca fala, tem vocal e não é ao vivo.
 
 ### Correlação entre as características
-![Correlação](graficos/2_correlacao.png)
+![Correlação](gráficos/2_correlacao.png)
 
 Energy e loudness andam juntas (0,76). Energy e acousticness andam em sentido oposto (-0,74).
 
 ### Perfil de alguns gêneros
-![Perfil dos gêneros](graficos/3_perfil_dos_generos.png)
+![Perfil dos gêneros](gráficos/3_perfil_dos_generos.png)
 
 O som muda de um gênero para outro: a clássica é calma, acústica e instrumental, e o metal é energético e alto.
 
 ### Escolha do k (cotovelo e Silhouette)
-![Cotovelo e Silhouette](graficos/4_cotovelo_e_silhouette.png)
+![Cotovelo e Silhouette](gráficos/4_cotovelo_e_silhouette.png)
 
 Fora o k = 2, o pico do Silhouette é em k = 7.
 
 ### Comparação dos algoritmos
-![Comparação dos algoritmos](graficos/5_comparacao_algoritmos.png)
+![Comparação dos algoritmos](gráficos/5_comparacao_algoritmos.png)
 
 O DBSCAN tem os melhores números, mas descarta 18,4% das músicas como ruído. Escolhemos o K-Means.
 
 ### Perfil de cada cluster
-![Perfil dos clusters](graficos/6_perfil_dos_clusters.png)
+![Perfil dos clusters](gráficos/6_perfil_dos_clusters.png)
 
 Valores em desvios-padrão em relação à média geral: vermelho é acima da média e azul é abaixo.
 
 ### Clusters no PCA
-![PCA dos clusters](graficos/7_pca_dos_clusters.png)
+![PCA dos clusters](gráficos/7_pca_dos_clusters.png)
 
 O PCA reduz as 9 características a 2 eixos só para desenhar. Os grupos aparecem encostados, o que combina com o Silhouette baixo.
 
