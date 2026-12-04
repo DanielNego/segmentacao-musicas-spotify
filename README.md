@@ -1,7 +1,7 @@
 # Segmentação de músicas do Spotify (aprendizado não supervisionado)
 
 Projeto de Aprendizado de Máquina Não Supervisionado.
-Autores: Daniel Reis e Caio Nunes.
+Autor: Daniel Reis
 
 ## A pergunta
 
